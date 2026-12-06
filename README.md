@@ -29,6 +29,6 @@
 ## :mailbox_with_mail: Contact
 <div align="left">
 <a href="https://zenonai.net"><img src="https://img.shields.io/badge/zenonai.net-100000?style=for-the-badge"/></a>
-<a href="mailto:ofpol@proton.me"><img src="https://img.shields.io/badge/Mail-160f33?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+<a href="mailto:admin@ofpol.com"><img src="https://img.shields.io/badge/Mail-160f33?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
 <a href="https://discordapp.com/users/1553516844386885794"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </div>
