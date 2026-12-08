@@ -14,7 +14,7 @@
 ## 🌍 Languages:
 > - `Turkish —  Native`
 > - `English —  Fluent`
-> - `German — Working Proficiency`
+> - `German — Proficient`
 
 ---
 
