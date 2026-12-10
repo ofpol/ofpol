@@ -32,3 +32,5 @@
 <a href="mailto:admin@ofpol.com"><img src="https://img.shields.io/badge/Mail-160f33?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
 <a href="https://discordapp.com/users/1553516844386885794"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </div>
+<br>
+<img src='https://traceback.x2v1.com/favicon.ico' width='32px' height='32px'>
